@@ -1,0 +1,289 @@
+{
+  "info": {
+    "_postman_id": "3045658d-75ef-42bd-a194-c6cd4bb64bb9",
+    "name": "EvaluacionS3",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "43576964"
+  },
+  "item": [
+    {
+      "name": "Empleados",
+      "item": [
+        {
+          "name": "obtenerTodos",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "buscar por id",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/v1/employees/buscarEmpleado",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "v1",
+                "employees",
+                "buscarEmpleado"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "eliminar empleado",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/v1/employees/eliminarEmpleado",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "v1",
+                "employees",
+                "eliminarEmpleado"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "guardar registro",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": 2,\n    \"name\": \"ARIANNA\",\n    \"lastName\": \"CORONA\",\n    \"birthdate\": \"1990-12-28\",\n    \"genderId\": 2,\n    \"jobId\": 3\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/v1/employees/guardarEmpleado",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "v1",
+                "employees",
+                "guardarEmpleado"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "editar empleado",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": 2,\n    \"name\": \"ARIANNA\",\n    \"lastName\": \"CORONA\",\n    \"birthdate\": \"1990-12-28\",\n    \"genderId\": 2,\n    \"jobId\": 3\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/v1/employees/guardarEmpleado",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "v1",
+                "employees",
+                "guardarEmpleado"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Worked hours",
+      "item": [
+        {
+          "name": "ver todos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:9000/v1/workedHours/ver",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "v1",
+                "workedHours",
+                "ver"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Guardar",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": 2, // <-- Este ID debe ser diferente al anterior\n    \"employeeId\": 1,\n    \"workedHours\": 5,\n    \"workedDate\": \"2026-02-02\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/v1/workedHours/guardar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "v1",
+                "workedHours",
+                "guardar"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Editar registro",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": 1,\n    \"employeeId\": 1,\n    \"workedHours\": 10,\n    \"workedDate\": \"2026-02-06\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/v1/workedHours/guardar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "v1",
+                "workedHours",
+                "guardar"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Editar registro Copy",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": 1,\n    \"employeeId\": 1,\n    \"workedHours\": 10,\n    \"workedDate\": \"2026-02-06\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/v1/workedHours/guardar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "v1",
+                "workedHours",
+                "guardar"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Buscar",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": 1,\n    \"employeeId\": 1,\n    \"workedHours\": 10,\n    \"workedDate\": \"2026-02-06\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/v1/workedHours/guardar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "v1",
+                "workedHours",
+                "guardar"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
